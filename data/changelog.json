@@ -5421,5 +5421,26 @@
       "openrouter",
       "litellm"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "model": "Hy4",
+    "field": "price_input",
+    "old": 0.42,
+    "new": 0.42,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "model": "Ling 3.2 Air",
+    "field": "added",
+    "old": null,
+    "new": "new model",
+    "sources": [
+      "https://openrouter.ai/inclusionai/ling-3.2-air"
+    ]
   }
 ]
