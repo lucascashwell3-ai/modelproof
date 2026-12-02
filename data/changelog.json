@@ -5442,5 +5442,70 @@
     "sources": [
       "https://openrouter.ai/inclusionai/ling-3.2-air"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "model": "Gemini 4 Argon",
+    "field": "price_input",
+    "old": 2,
+    "new": 4,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "model": "Gemini 4 Argon",
+    "field": "price_output",
+    "old": 10,
+    "new": 20,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "model": "Hy4",
+    "field": "price_input",
+    "old": 0.42,
+    "new": 0.42,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "model": "Gemini 4 Carbon",
+    "field": "price_input",
+    "old": 2,
+    "new": 4,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "model": "Gemini 4 Carbon",
+    "field": "price_output",
+    "old": 10,
+    "new": 20,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "model": "Amazon Ergo",
+    "field": "added",
+    "old": null,
+    "new": "new model",
+    "sources": [
+      "https://openrouter.ai/amazon/ergo-1.0"
+    ]
   }
 ]
