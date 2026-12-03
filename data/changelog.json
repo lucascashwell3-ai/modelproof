@@ -5507,5 +5507,26 @@
     "sources": [
       "https://openrouter.ai/amazon/ergo-1.0"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "model": "Hy4",
+    "field": "price_input",
+    "old": 0.42,
+    "new": 0.42,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "model": "GLM 5.4",
+    "field": "added",
+    "old": null,
+    "new": "new model",
+    "sources": [
+      "https://openrouter.ai/z-ai/glm-5.4"
+    ]
   }
 ]
