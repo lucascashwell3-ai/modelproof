@@ -5528,5 +5528,15 @@
     "sources": [
       "https://openrouter.ai/z-ai/glm-5.4"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "model": "Claude Fable 5.2",
+    "field": "best_for+use_well",
+    "old": null,
+    "new": "usage guidance",
+    "sources": [
+      "https://www.anthropic.com/news/claude-fable-and-mythos-5-2"
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "models": [
     {
       "id": "claude-opus-5",
@@ -35064,18 +35064,31 @@
         "aime": null,
         "mmlu_pro": null
       },
-      "best_for": [],
+      "best_for": [
+        "coding",
+        "agentic",
+        "reasoning",
+        "vision",
+        "writing",
+        "speed"
+      ],
       "strengths": [],
       "weaknesses": [],
       "verdict": null,
       "confidence": "low",
       "sources": [
-        "https://openrouter.ai/anthropic/claude-fable-5.2"
+        "https://openrouter.ai/anthropic/claude-fable-5.2",
+        "https://www.anthropic.com/news/claude-fable-and-mythos-5-2"
       ],
       "coding_score": null,
       "coding_basis": null,
       "coding_confidence": "low",
-      "use_well": [],
+      "use_well": [
+        "At Low effort it already matches Opus 5.5's top score on Humanity's Last Exam for under a tenth of the cost per task, so don't default to Max for knowledge-heavy work.",
+        "Reach for High effort on long, unattended agentic work: Anthropic's own testers ran 10-12 hour security audits comfortably at that level.",
+        "Fast mode speeds generation up to 2.5x but costs double ($16/$80 per million tokens vs the standard $8/$40) - reserve it for latency-sensitive use, not routine work.",
+        "Its safety safeguards block most cybersecurity prompts and silently fall back to Opus 4.8 (cyber) or Opus 5 (biology), so route red-team or pentest-style tasks to a different model."
+      ],
       "task_copy": {},
       "task_fit_judged": null,
       "usage": {
