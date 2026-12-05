@@ -1,13 +1,13 @@
 {
   "job": "collect",
-  "ran_at": "2026-12-05T00:33:58.098Z",
+  "ran_at": "2026-12-05T15:08:12.558Z",
   "applied": 0,
-  "held": 85,
-  "confirmed": 151,
-  "new_models": 5,
-  "dropped": 466,
+  "held": 86,
+  "confirmed": 161,
+  "new_models": 0,
+  "dropped": 472,
   "worklist_items": 15,
   "availability_changed": 0,
-  "usage_changed": 105,
+  "usage_changed": 3,
   "ok": true
 }

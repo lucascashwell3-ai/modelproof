@@ -26164,7 +26164,7 @@
       "usage": {
         "openrouter": {
           "category": "overall",
-          "share": 2.86,
+          "share": 2.87,
           "rank": 6,
           "as_of": "2026-12-04",
           "source_url": "https://openrouter.ai/api/frontend/v1/rankings/models"
@@ -41097,7 +41097,13 @@
       "task_copy": {},
       "task_fit_judged": null,
       "usage": {
-        "openrouter": null
+        "openrouter": {
+          "category": "overall",
+          "share": 0.02,
+          "rank": 121,
+          "as_of": "2026-12-04",
+          "source_url": "https://openrouter.ai/api/frontend/v1/rankings/models"
+        }
       },
       "auto_added": "2026-12-05",
       "availability": {
@@ -41331,7 +41337,13 @@
       "task_copy": {},
       "task_fit_judged": null,
       "usage": {
-        "openrouter": null
+        "openrouter": {
+          "category": "overall",
+          "share": 0,
+          "rank": 554,
+          "as_of": "2026-12-04",
+          "source_url": "https://openrouter.ai/api/frontend/v1/rankings/models"
+        }
       },
       "auto_added": "2026-12-05",
       "availability": {
