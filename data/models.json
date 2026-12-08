@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "models": [
     {
       "id": "claude-opus-5",
@@ -34374,18 +34374,30 @@
         "aime": null,
         "mmlu_pro": null
       },
-      "best_for": [],
+      "best_for": [
+        "vision",
+        "agentic",
+        "writing",
+        "long-context"
+      ],
       "strengths": [],
       "weaknesses": [],
       "verdict": null,
       "confidence": "low",
       "sources": [
-        "https://openrouter.ai/openai/gpt-6.1-terra-pro"
+        "https://openrouter.ai/openai/gpt-6.1-terra-pro",
+        "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+        "https://writingmate.ai/models/openai/gpt-6.1-terra-pro"
       ],
       "coding_score": null,
       "coding_basis": null,
       "coding_confidence": "low",
-      "use_well": [],
+      "use_well": [
+        "Terra Pro runs the same model as GPT-6.1 Terra with reasoning.effort set to pro, so reserve it for visual-reasoning or computer-use jobs where the extra accuracy is worth more reasoning cost, not everyday chat.",
+        "Cached input costs $0.05 per million tokens versus $1 for fresh input, so keep stable prompt prefixes like system instructions or long documents in place across calls instead of resending them.",
+        "Batch and Flex processing run at 50% of Standard pricing, so route non-urgent jobs like bulk document or image analysis through Batch rather than real-time calls.",
+        "Prompts over 272K input tokens double the input/cache rate and add 1.5x to output cost on the full request, so keep requests under that threshold when cost matters."
+      ],
       "task_copy": {},
       "task_fit_judged": null,
       "usage": {
@@ -37309,18 +37321,29 @@
         "aime": null,
         "mmlu_pro": null
       },
-      "best_for": [],
+      "best_for": [
+        "coding",
+        "agentic",
+        "vision",
+        "long-context"
+      ],
       "strengths": [],
       "weaknesses": [],
       "verdict": null,
       "confidence": "low",
       "sources": [
-        "https://openrouter.ai/openai/gpt-6.2-astra-pro"
+        "https://openrouter.ai/openai/gpt-6.2-astra-pro",
+        "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
       ],
       "coding_score": null,
       "coding_basis": null,
       "coding_confidence": "low",
-      "use_well": [],
+      "use_well": [
+        "Reasoning can't be disabled on this model line — the API rejects reasoning.effort=none — so budget for always-on chain-of-thought cost rather than expecting a fast, non-reasoning mode.",
+        "Pro-level reasoning spends far more reasoning tokens per request than the standard Astra model, so reserve it for hard, high-stakes problems and use standard Astra for everyday coding and chat work.",
+        "It supports a Multi-agent beta in the Responses API that lets it delegate work to subagents, so use that for large multi-step coding or research jobs instead of one long single-agent run.",
+        "Cached input runs at $0.40 per million tokens versus $8 for fresh input, so keep long project context like a codebase or docs in a reused prefix rather than resending it each call."
+      ],
       "task_copy": {},
       "task_fit_judged": null,
       "usage": {
@@ -37549,18 +37572,29 @@
         "aime": null,
         "mmlu_pro": null
       },
-      "best_for": [],
+      "best_for": [
+        "coding",
+        "agentic",
+        "vision",
+        "long-context"
+      ],
       "strengths": [],
       "weaknesses": [],
       "verdict": null,
       "confidence": "low",
       "sources": [
-        "https://openrouter.ai/openai/gpt-6.2-astra"
+        "https://openrouter.ai/openai/gpt-6.2-astra",
+        "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
       ],
       "coding_score": null,
       "coding_basis": null,
       "coding_confidence": "low",
-      "use_well": [],
+      "use_well": [
+        "It builds and revises software and can use a computer directly, so use it for end-to-end coding and agentic tasks rather than treating it as a chat-only model.",
+        "Reasoning can't be disabled (the API rejects reasoning.effort=none), so factor always-on reasoning cost into your budget instead of expecting a fast, no-think mode.",
+        "Delegate large multi-step jobs to the Responses API's Multi-agent beta so subagents split the work instead of one long single-agent call.",
+        "Cached input costs $0.40 per million tokens versus $8 fresh, and Batch processing is half of Standard price, so cache stable context and batch non-urgent jobs to cut cost."
+      ],
       "task_copy": {},
       "task_fit_judged": null,
       "usage": {

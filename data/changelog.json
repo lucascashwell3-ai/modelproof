@@ -5609,5 +5609,37 @@
     "sources": [
       "https://epoch.ai/data/benchmark_data.zip"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "model": "GPT-6.1 Terra Pro",
+    "field": "best_for+use_well",
+    "old": null,
+    "new": "usage guidance",
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+      "https://writingmate.ai/models/openai/gpt-6.1-terra-pro"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "model": "GPT-6.2 Astra Pro",
+    "field": "best_for+use_well",
+    "old": null,
+    "new": "usage guidance",
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "https://openrouter.ai/openai/gpt-6.2-astra-pro"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "model": "GPT-6.2 Astra",
+    "field": "best_for+use_well",
+    "old": null,
+    "new": "usage guidance",
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+    ]
   }
 ]
