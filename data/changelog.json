@@ -5641,5 +5641,27 @@
     "sources": [
       "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "model": "Hy4 flash",
+    "field": "price_input",
+    "old": 0.04,
+    "new": 0.07,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "model": "Hy4 flash",
+    "field": "price_output",
+    "old": 0.18,
+    "new": 0.28,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
   }
 ]
