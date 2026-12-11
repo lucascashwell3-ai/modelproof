@@ -5663,5 +5663,35 @@
       "openrouter",
       "litellm"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "model": "Hy-MT2-7B",
+    "field": "best_for+use_well",
+    "old": null,
+    "new": "usage guidance",
+    "sources": [
+      "https://huggingface.co/tencent/Hy-MT2-7B"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "model": "Hy4 flash",
+    "field": "best_for+use_well",
+    "old": null,
+    "new": "usage guidance",
+    "sources": [
+      "https://huggingface.co/tencent/hy4-flash"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "model": "Hy4",
+    "field": "best_for+use_well",
+    "old": null,
+    "new": "usage guidance",
+    "sources": [
+      "https://huggingface.co/tencent/Hy4-preview"
+    ]
   }
 ]

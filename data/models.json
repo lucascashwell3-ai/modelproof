@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "models": [
     {
       "id": "claude-opus-5",
@@ -20785,7 +20785,9 @@
         "aime": null,
         "mmlu_pro": null
       },
-      "best_for": [],
+      "best_for": [
+        "writing"
+      ],
       "strengths": [],
       "weaknesses": [],
       "verdict": null,
@@ -20793,7 +20795,10 @@
       "coding_score": null,
       "coding_basis": null,
       "coding_confidence": "low",
-      "use_well": [],
+      "use_well": [
+        "It's a dedicated translation specialist across 33 languages per its own model card, not a general chat or reasoning model — route general queries elsewhere.",
+        "No default system prompt is set on this model, per the card — supply your own system prompt and its recommended sampling settings rather than relying on defaults."
+      ],
       "task_copy": {},
       "id": "hy-mt2-7b",
       "name": "Hy-MT2-7B",
@@ -34868,18 +34873,29 @@
         "aime": null,
         "mmlu_pro": null
       },
-      "best_for": [],
+      "best_for": [
+        "coding",
+        "agentic",
+        "research",
+        "long-context"
+      ],
       "strengths": [],
       "weaknesses": [],
       "verdict": null,
       "confidence": "low",
       "sources": [
-        "https://openrouter.ai/tencent/hy4"
+        "https://openrouter.ai/tencent/hy4",
+        "https://huggingface.co/tencent/Hy4-preview"
       ],
       "coding_score": null,
       "coding_basis": null,
       "coding_confidence": "low",
-      "use_well": [],
+      "use_well": [
+        "Tencent's card calls this an early version with headroom left in training, and flags two known issues: it can over-think complex tasks and over-verify its own work — skip extra 'double-check' instructions, it already does that.",
+        "Context runs up to 1M tokens per the spec table — paste full codebases or document sets in rather than pre-chunking them.",
+        "Reasoning defaults to 'high' with thinking on; pass reasoning_effort='no_think' for quick, direct answers when you don't need the deliberation.",
+        "Recommended sampling is temperature=0.9, top_p=1.0 per the model card — don't just reuse another model's defaults."
+      ],
       "task_copy": {},
       "task_fit_judged": null,
       "usage": {
@@ -36770,18 +36786,28 @@
         "aime": null,
         "mmlu_pro": null
       },
-      "best_for": [],
+      "best_for": [
+        "research",
+        "writing",
+        "cheap-bulk",
+        "speed"
+      ],
       "strengths": [],
       "weaknesses": [],
       "verdict": null,
       "confidence": "low",
       "sources": [
-        "https://openrouter.ai/tencent/hy4-flash"
+        "https://openrouter.ai/tencent/hy4-flash",
+        "https://huggingface.co/tencent/hy4-flash"
       ],
       "coding_score": null,
       "coding_basis": null,
       "coding_confidence": "low",
-      "use_well": [],
+      "use_well": [
+        "Use it for everyday work — deep search, document processing, slides, simple frontend demos, and computer use — per Tencent's card; step up to Hy4 only for long-horizon software engineering, where Hy4 has the higher ceiling.",
+        "Tencent's card reports its average cost per task at about 1/20 of Hy4 and 1/13 of Hy4 preview, so default to flash and escalate only when its output quality falls short.",
+        "Decoding runs past 150 tokens/s per the model card — pass reasoning_effort='no_think' when you don't need the default-on thinking mode, to cut latency further."
+      ],
       "task_copy": {},
       "task_fit_judged": null,
       "usage": {
