@@ -5693,5 +5693,26 @@
     "sources": [
       "https://huggingface.co/tencent/Hy4-preview"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "model": "Hy4",
+    "field": "price_input",
+    "old": 0.42,
+    "new": 0.42,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "model": "GPT-6.3 Astra",
+    "field": "added",
+    "old": null,
+    "new": "new model",
+    "sources": [
+      "https://openrouter.ai/openai/gpt-6.3-astra"
+    ]
   }
 ]
