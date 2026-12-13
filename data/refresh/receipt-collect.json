@@ -1,8 +1,8 @@
 {
   "job": "collect",
-  "ran_at": "2026-12-12T21:29:13.910Z",
+  "ran_at": "2026-12-13T20:50:29.889Z",
   "applied": 1,
-  "held": 87,
+  "held": 86,
   "confirmed": 163,
   "new_models": 0,
   "dropped": 466,
