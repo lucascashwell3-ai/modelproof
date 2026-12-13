@@ -1,13 +1,13 @@
 {
   "job": "defaults-watch",
-  "ran_at": "2026-12-06T08:57:56.597Z",
+  "ran_at": "2026-12-13T14:32:07.469Z",
   "ok": false,
   "rules": 103,
   "outcomes": {
-    "broken:missing": 34,
-    "ok": 64,
+    "broken:missing": 39,
+    "ok": 60,
     "change": 2,
-    "needs-review": 3
+    "needs-review": 2
   },
   "changes": [
     {
@@ -26,9 +26,8 @@
   "stamped_tools": [],
   "blocked_runs": {},
   "sweep_blocked_runs": {
-    "https://o-mega.ai/articles/gemini-3-5-flash-benchmarks-cost-and-guide": 1,
-    "https://officechai.com/ai/muse-spark-1-3-benchmarks/": 4,
-    "https://thenewstack.io/ibm-granite-reasoning-models/": 5,
-    "https://thenewstack.io/openai-gpt6-astra-benchmarks/": 5
+    "https://officechai.com/ai/muse-spark-1-3-benchmarks/": 5,
+    "https://thenewstack.io/ibm-granite-reasoning-models/": 6,
+    "https://thenewstack.io/openai-gpt6-astra-benchmarks/": 6
   }
 }
