@@ -5736,5 +5736,26 @@
       "openrouter",
       "litellm"
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "model": "Hy4",
+    "field": "price_input",
+    "old": 0.42,
+    "new": 0.42,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "model": "DeepSeek V4.1 Flash 1214",
+    "field": "added",
+    "old": null,
+    "new": "new model",
+    "sources": [
+      "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+    ]
   }
 ]
