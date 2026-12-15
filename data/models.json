@@ -16601,7 +16601,15 @@
         "aime": null,
         "mmlu_pro": null
       },
-      "best_for": [],
+      "best_for": [
+        "coding",
+        "research",
+        "agentic",
+        "reasoning",
+        "vision",
+        "long-context",
+        "cheap-bulk"
+      ],
       "strengths": [],
       "weaknesses": [],
       "verdict": null,
@@ -16609,7 +16617,11 @@
       "coding_score": null,
       "coding_basis": null,
       "coding_confidence": "low",
-      "use_well": [],
+      "use_well": [
+        "Qwen3.8-27B matches the larger Qwen3.7-plus MoE model's performance per Alibaba, so pick it over that 10x-larger model when budget or latency matters more than extra headroom.",
+        "Context defaults to a native 262K tokens and extends to 1 million -- reserve the extended window for genuinely long documents since 262K already covers most long-context needs.",
+        "Quantized builds can run locally on consumer hardware or even a laptop per Alibaba, making self-hosting a realistic cheap-bulk option instead of paying API rates for high-volume, low-stakes calls."
+      ],
       "task_copy": {},
       "id": "qwen3-8-27b",
       "name": "Qwen3.8 27B",
@@ -24226,12 +24238,12 @@
               "sentence": "DeepSeek's own model card reports DeepSeek-V4-Flash-Vision-Exp scoring 83.9 on Terminal Bench 2.1, slightly above the text-only DeepSeek-V4-Flash-0731's 82.7, while adding multimodal input support.",
               "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/raw/main/README.md",
               "tier": "lab",
-              "date": "2026-09-06",
+              "date": "2026-12-15",
               "quote": "Compared to DeepSeek-V4-Flash-0731, DeepSeek-V4-Flash-Vision-Exp achieves substantial improvements on its multimodal agent capabilities, while maintaining comparable performance on text-only agent tasks."
             }
           ],
           "reconciliation": null,
-          "as_of": "2026-09-07"
+          "as_of": "2026-12-15"
         }
       },
       "usage": {
@@ -24873,12 +24885,12 @@
               "sentence": "DeepSeek's own model card reports DeepSeek-V4-Flash-0731 scoring 82.7 on Terminal Bench 2.1, close to GLM-5.2's 81.0 and Claude Opus-4.8's 85.0, in a table comparing it with DeepSeek-V4-Pro (Preview), GLM-5.2, and Opus-4.8.",
               "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/README.md",
               "tier": "lab",
-              "date": "2026-09-06",
+              "date": "2026-12-15",
               "quote": "DeepSeek-V4-Flash-0731 outperforms DeepSeek-V4-Pro (Preview) on benchmarks listed below despite its far smaller activated parameter count"
             }
           ],
           "reconciliation": null,
-          "as_of": "2026-09-07"
+          "as_of": "2026-12-15"
         }
       },
       "usage": {
@@ -25153,14 +25165,29 @@
       "verdict": null,
       "confidence": "low",
       "sources": [
-        "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+        "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/main/README.md"
       ],
       "coding_score": null,
       "coding_basis": null,
       "coding_confidence": "low",
       "use_well": [],
       "task_copy": {},
-      "task_fit_judged": null,
+      "task_fit_judged": {
+        "coding": {
+          "claims": [
+            {
+              "sentence": "DeepSeek's own HuggingFace model card for DeepSeek-V4.1-Flash reports it scoring 90.6 on Terminal-Bench 2.1 (Pass@1), ahead of DeepSeek-V4-Flash's 82.7 in the same table.",
+              "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/main/README.md",
+              "tier": "lab",
+              "date": "2026-12-15",
+              "quote": "| Terminal-Bench 2.1 (Pass@1) | 89.1 | 88.8 | 88.3 | 88.2 | 87.9 | 82.7 | **90.6** |"
+            }
+          ],
+          "reconciliation": null,
+          "as_of": "2026-12-15"
+        }
+      },
       "usage": {
         "openrouter": {
           "category": "overall",
@@ -30991,7 +31018,14 @@
         "aime": null,
         "mmlu_pro": null
       },
-      "best_for": [],
+      "best_for": [
+        "vision",
+        "agentic",
+        "coding",
+        "reasoning",
+        "long-context",
+        "speed"
+      ],
       "strengths": [],
       "weaknesses": [],
       "verdict": null,
@@ -31003,7 +31037,12 @@
       "coding_score": null,
       "coding_basis": null,
       "coding_confidence": "low",
-      "use_well": [],
+      "use_well": [
+        "Nemotron 3.5 Super VL offers three reasoning levels (off, on-medium, on) -- use on-medium for lower latency since NVIDIA says it trims tokens versus full 'on' reasoning at some accuracy cost.",
+        "Reasoning tokens and the final answer share the same max_tokens budget, so size output budgets generously when running full 'on' reasoning or responses can get truncated.",
+        "The NVFP4-quantized build matches BF16 within 1-3 points on most benchmarks, but drops more on WebVoyager (77.72 to 66.31) and DeepSWE (24.65 to 18.2) -- avoid it for agentic browsing or SWE-bench-style coding tasks.",
+        "For DGX Spark deployments, NVIDIA recommends enabling LiliCorr speculative decoding in all scenarios to improve throughput."
+      ],
       "task_copy": {},
       "task_fit_judged": {
         "vision": {

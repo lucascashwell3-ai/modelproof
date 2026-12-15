@@ -5757,5 +5757,55 @@
     "sources": [
       "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "model": "Nemotron 3.5 Super VL",
+    "field": "best_for+use_well",
+    "old": null,
+    "new": "usage guidance",
+    "sources": [
+      "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "model": "Qwen3.8 27B",
+    "field": "best_for+use_well",
+    "old": null,
+    "new": "usage guidance",
+    "sources": [
+      "https://www.alibabacloud.com/blog/alibaba-unveils-qwen3-8-27b-and-releases-weights-of-qwen3-8-flagship-model_603463"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "model": "DeepSeek V4.1 Flash",
+    "field": "task_fit_judged.coding",
+    "old": null,
+    "new": "1 claim(s)",
+    "sources": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/main/README.md"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "model": "DeepSeek V4 Flash 0731",
+    "field": "task_fit_judged.coding",
+    "old": "1 claim(s) as of 2026-09-07",
+    "new": "1 claim(s)",
+    "sources": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/README.md"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "model": "DeepSeek V4 Flash Vision Exp",
+    "field": "task_fit_judged.coding",
+    "old": "1 claim(s) as of 2026-09-07",
+    "new": "1 claim(s)",
+    "sources": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/raw/main/README.md"
+    ]
   }
 ]
