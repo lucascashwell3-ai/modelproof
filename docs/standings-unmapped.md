@@ -127,6 +127,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `gemma-3-27b-it`
 - `gemma-3-4b-it`
 - `gemma-4-26b-a4b-it_minimal`
+- `gemma-4-31B-it-qat-w4a16-ct`
 - `gemma-4-31B-it-self-hosted`
 - `gemma-4-31b-it_minimal`
 - `glm-4.7`
@@ -214,7 +215,6 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `mistral-small-3-2501`
 - `mistral-small-3.1-2503`
 - `mistral-small-3.2-2506`
-- `muse-ember-1.1_max`
 - `muse-spark`
 - `nemotron-3-ultra`
 - `o1-2024-12-17_high`
@@ -279,7 +279,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `seed-1.8_high`
 - `seed-oss-36b-instruct`
 
-## epoch-ai / simpleqa_verified.csv (61)
+## epoch-ai / simpleqa_verified.csv (60)
 
 - `Ergo`
 - `Muse-Spark-Open-816B-A42B_xhigh`
@@ -300,8 +300,8 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `flint`
 - `flint-int4-gguf`
 - `gemini-3-flash-preview_high`
+- `gemma-4-31B-it-qat-w4a16-ct`
 - `gemma-4-31B-it-self-hosted`
-- `gemma-4-31b-it`
 - `glm-4.7`
 - `glm-5.1`
 - `gpt-4.1-2025-04-14`
@@ -329,7 +329,6 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `kimi-k3.1-pro-together_max`
 - `mistral-large-4-0-oss_high`
 - `mistral-large-4-0_high`
-- `muse-ember-1.1_max`
 - `o1-2024-12-17_high`
 - `o3-2025-04-16_high`
 - `o3-mini-2025-01-31_high`
@@ -1085,7 +1084,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `qwen2.5-max`
 - `qwen3-235b-a22b`
 
-## epoch-ai / frontiermath_tiers_1_3_v2.csv (75)
+## epoch-ai / frontiermath_tiers_1_3_v2.csv (76)
 
 - `Ergo`
 - `Muse-Spark-Open-816B-A42B_xhigh`
@@ -1100,6 +1099,8 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `gemini-3.1-flash-lite_low`
 - `gemini-3.1-flash-lite_minimal`
 - `gemini-3.5-flash-lite_high`
+- `gemma-4-31B-it-qat-w4a16-ct`
+- `gemma-4-31B-it-self-hosted`
 - `glm-5.1`
 - `glm-5.1_none`
 - `glm-5.3-flash_max`
@@ -1136,7 +1137,6 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `kimi-k3.1-pro-together_max`
 - `mistral-large-4-0_high`
 - `muse-ember-1.0_max`
-- `muse-ember-1.1_max`
 - `muse-wonder-1.0_max`
 - `o1-2024-12-17_high`
 - `o1-2024-12-17_low`
@@ -1163,7 +1163,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `qwen3.7-plus_none`
 - `qwen3.8-max-0902_xhigh`
 
-## epoch-ai / frontiermath_tier_4_v2.csv (35)
+## epoch-ai / frontiermath_tier_4_v2.csv (36)
 
 - `Ergo`
 - `Muse-Spark-Open-816B-A42B_xhigh`
@@ -1176,6 +1176,8 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `gemini-2.5-pro`
 - `gemini-3-flash-preview`
 - `gemini-3.5-flash-lite_high`
+- `gemma-4-31B-it-qat-w4a16-ct`
+- `gemma-4-31B-it-self-hosted`
 - `glm-5.3-flash_max`
 - `gpt-5-2025-08-07_high`
 - `gpt-5-mini-2025-08-07_high`
@@ -1195,7 +1197,6 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `kimi-k3.1-pro-together_max`
 - `mistral-large-4-0_high`
 - `muse-ember-1.0_max`
-- `muse-ember-1.1_max`
 - `muse-wonder-1.0_max`
 - `o3-mini-2025-01-31_high`
 - `qwen3.7-max`
@@ -1356,6 +1357,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `gemma-3-27b-it`
 - `gemma-3-4b-it`
 - `gemma-4-26b-a4b-it_minimal`
+- `gemma-4-31B-it-qat-w4a16-ct`
 - `gemma-4-31B-it-self-hosted`
 - `gemma-4-31b-it_minimal`
 - `glm-4.7`
@@ -1439,7 +1441,6 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `mistral-small-3.1-2503`
 - `mistral-small-3.2-2506`
 - `muse-ember-1.0_max`
-- `muse-ember-1.1_max`
 - `muse-spark`
 - `muse-wonder-1.0_max`
 - `nemotron-3-ultra`
