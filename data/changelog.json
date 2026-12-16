@@ -5807,5 +5807,36 @@
     "sources": [
       "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/raw/main/README.md"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "model": "Hy4",
+    "field": "price_input",
+    "old": 0.42,
+    "new": 0.42,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "model": "Qwen3.8 Flash Next",
+    "field": "added",
+    "old": null,
+    "new": "new model",
+    "sources": [
+      "https://openrouter.ai/qwen/qwen3.8-flash-next"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "model": "CursorBench ladder",
+    "field": "effort_ladders",
+    "old": "Claude Opus 5.5, Claude Haiku 5.5, Gemini 4 Neon, Claude Sonnet 5.5, Claude Fable 5.2, Gemini 4 Hydrogen, Gemini 4 Carbon, Gemini 4 Argon, Grok 4.7, Muse Spark 1.3",
+    "new": "Claude Opus 5.5, Claude Haiku 5.5, Claude Sonnet 5.5, Gemini 4 Neon, Claude Fable 5.2, Gemini 4 Hydrogen, Gemini 4 Carbon, GPT-6.3 Astra, Gemini 4 Argon, Grok 4.7, Muse Spark 1.3",
+    "sources": [
+      "https://epoch.ai/data/benchmark_data.zip"
+    ]
   }
 ]
