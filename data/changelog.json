@@ -5859,5 +5859,36 @@
     "sources": [
       "https://openrouter.ai/meta/muse-ember-1.1"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "model": "Hy4",
+    "field": "price_input",
+    "old": 0.42,
+    "new": 0.42,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "model": "Mistral 5 Flash",
+    "field": "added",
+    "old": null,
+    "new": "new model",
+    "sources": [
+      "https://openrouter.ai/mistralai/mistral-5-flash"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "model": "Mistral 5 Nano",
+    "field": "added",
+    "old": null,
+    "new": "new model",
+    "sources": [
+      "https://openrouter.ai/mistralai/mistral-5-nano"
+    ]
   }
 ]
