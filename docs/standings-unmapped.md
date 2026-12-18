@@ -5,7 +5,7 @@ live tester feed and could not be matched to a catalog model id — never guesse
 appears in any model's `standings`. A future run re-checks all of these; add an alias to
 `scripts/model-aliases.json` only after confirming the feed name really is that model.
 
-## epoch-ai / gpqa_diamond.csv (271)
+## epoch-ai / gpqa_diamond.csv (272)
 
 - `DeepSeek-R1`
 - `DeepSeek-R1-0528`
@@ -204,6 +204,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `magistral-small-2509`
 - `ministral-3b-2410`
 - `ministral-8b-2410`
+- `mistral-5-0-flash_max`
 - `mistral-large-2402`
 - `mistral-large-2407`
 - `mistral-large-2411`
@@ -279,7 +280,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `seed-1.8_high`
 - `seed-oss-36b-instruct`
 
-## epoch-ai / simpleqa_verified.csv (60)
+## epoch-ai / simpleqa_verified.csv (61)
 
 - `Ergo`
 - `Muse-Spark-Open-816B-A42B_xhigh`
@@ -327,6 +328,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `kimi-k2.5`
 - `kimi-k2.7-code`
 - `kimi-k3.1-pro-together_max`
+- `mistral-5-0-flash_max`
 - `mistral-large-4-0-oss_high`
 - `mistral-large-4-0_high`
 - `o1-2024-12-17_high`
@@ -1082,7 +1084,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `qwen2.5-max`
 - `qwen3-235b-a22b`
 
-## epoch-ai / frontiermath_tiers_1_3_v2.csv (77)
+## epoch-ai / frontiermath_tiers_1_3_v2.csv (78)
 
 - `Ergo`
 - `Muse-Spark-Open-816B-A42B_xhigh`
@@ -1134,6 +1136,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `hy4-fp8-modal_high`
 - `kimi-k2.7-code`
 - `kimi-k3.1-pro-together_max`
+- `mistral-5-0-flash_max`
 - `mistral-large-4-0_high`
 - `muse-ember-1.0_max`
 - `muse-wonder-1.0_max`
@@ -1162,7 +1165,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `qwen3.7-plus_none`
 - `qwen3.8-max-0902_xhigh`
 
-## epoch-ai / frontiermath_tier_4_v2.csv (36)
+## epoch-ai / frontiermath_tier_4_v2.csv (37)
 
 - `Ergo`
 - `Muse-Spark-Open-816B-A42B_xhigh`
@@ -1194,6 +1197,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `hy4-fp8-modal_high`
 - `kimi-k2.7-code`
 - `kimi-k3.1-pro-together_max`
+- `mistral-5-0-flash_max`
 - `mistral-large-4-0_high`
 - `muse-ember-1.0_max`
 - `muse-wonder-1.0_max`
@@ -1245,7 +1249,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `qwen3.7-max`
 - `step-5-preview_unknown`
 
-## epoch-ai / otis_mock_aime_2024_2025.csv (246)
+## epoch-ai / otis_mock_aime_2024_2025.csv (247)
 
 - `DeepSeek-R1`
 - `DeepSeek-R1-0528`
@@ -1428,6 +1432,7 @@ appears in any model's `standings`. A future run re-checks all of these; add an 
 - `kimi-k3.1-pro-together_max`
 - `magistral-small-2506`
 - `magistral-small-2509`
+- `mistral-5-0-flash_max`
 - `mistral-large-2402`
 - `mistral-large-2407`
 - `mistral-large-2411`
