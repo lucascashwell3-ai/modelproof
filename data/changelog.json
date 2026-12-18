@@ -5890,5 +5890,75 @@
     "sources": [
       "https://openrouter.ai/mistralai/mistral-5-nano"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "model": "GPT-6.1 Terra",
+    "field": "task_fit_judged.coding",
+    "old": null,
+    "new": "2 claim(s)",
+    "sources": [
+      "https://openai.com/index/introducing-gpt-6-1-terra/"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "model": "GPT-6.1 Terra",
+    "field": "task_fit_judged.agents",
+    "old": null,
+    "new": "1 claim(s)",
+    "sources": [
+      "https://openai.com/index/introducing-gpt-6-1-terra/"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "model": "GPT-6.1 Terra",
+    "field": "task_fit_judged.bulk",
+    "old": null,
+    "new": "1 claim(s)",
+    "sources": [
+      "https://openai.com/index/introducing-gpt-6-1-terra/"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "model": "Hy4",
+    "field": "task_fit_judged.vision",
+    "old": null,
+    "new": "1 claim(s)",
+    "sources": [
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/README.md"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "model": "Hy4",
+    "field": "task_fit_judged.agents",
+    "old": null,
+    "new": "1 claim(s)",
+    "sources": [
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/README.md"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "model": "Hy4",
+    "field": "task_fit_judged.frontend",
+    "old": null,
+    "new": "1 claim(s)",
+    "sources": [
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/README.md"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "model": "Hy4",
+    "field": "task_fit_judged.coding",
+    "old": null,
+    "new": "1 claim(s)",
+    "sources": [
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/README.md"
+    ]
   }
 ]

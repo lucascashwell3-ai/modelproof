@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "models": [
     {
       "id": "claude-opus-5",
@@ -34062,7 +34062,8 @@
       "confidence": "low",
       "sources": [
         "https://openrouter.ai/openai/gpt-6.1-terra",
-        "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+        "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+        "https://openai.com/index/introducing-gpt-6-1-terra/"
       ],
       "coding_score": null,
       "coding_basis": null,
@@ -34074,7 +34075,55 @@
         "The same 272K-input-token threshold applies before the 2x input/cache and 1.5x output surcharge kicks in, so keep prompts under that to avoid the pricing trap."
       ],
       "task_copy": {},
-      "task_fit_judged": null,
+      "task_fit_judged": {
+        "coding": {
+          "claims": [
+            {
+              "sentence": "OpenAI's own GPT-6.1 Terra launch post (Oct 26, 2026) states the model is a substantial step up from its predecessor for software-engineering work.",
+              "source_url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+              "tier": "lab",
+              "date": "2026-12-18",
+              "quote": "marks a substantial improvement over GPT-5.6 Terra for software engineering"
+            },
+            {
+              "sentence": "OpenAI's own launch post says GPT-6.1 Sol and GPT-6 Astra, not Terra, remain its recommended models for the hardest coding tasks.",
+              "source_url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+              "tier": "lab",
+              "date": "2026-12-18",
+              "quote": "For the most complex coding tasks, GPT-6.1 Sol and GPT-6 Astra remain the better choice",
+              "polarity": "negative"
+            }
+          ],
+          "reconciliation": null,
+          "as_of": "2026-12-18"
+        },
+        "agents": {
+          "claims": [
+            {
+              "sentence": "OpenAI's own launch post (Oct 26, 2026) positions GPT-6.1 Terra for the computer-based, multi-step work that fills an office workday.",
+              "source_url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+              "tier": "lab",
+              "date": "2026-12-18",
+              "quote": "it excels at the communication and computer-based tasks that fill the workday"
+            }
+          ],
+          "reconciliation": null,
+          "as_of": "2026-12-18"
+        },
+        "bulk": {
+          "claims": [
+            {
+              "sentence": "OpenAI's own launch post (Oct 26, 2026) says GPT-6.1 Terra's lower per-token cost makes high-volume, repetitive jobs like invoice reading practical to automate.",
+              "source_url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+              "tier": "lab",
+              "date": "2026-12-18",
+              "quote": "making it practical for developers to automate high-volume work, like reading incoming invoices"
+            }
+          ],
+          "reconciliation": null,
+          "as_of": "2026-12-18"
+        }
+      },
       "usage": {
         "openrouter": {
           "category": "overall",
@@ -34912,7 +34961,8 @@
       "confidence": "low",
       "sources": [
         "https://openrouter.ai/tencent/hy4",
-        "https://huggingface.co/tencent/Hy4-preview"
+        "https://huggingface.co/tencent/Hy4-preview",
+        "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/README.md"
       ],
       "coding_score": null,
       "coding_basis": null,
@@ -34924,7 +34974,60 @@
         "Recommended sampling is temperature=0.9, top_p=1.0 per the model card — don't just reuse another model's defaults."
       ],
       "task_copy": {},
-      "task_fit_judged": null,
+      "task_fit_judged": {
+        "vision": {
+          "claims": [
+            {
+              "sentence": "Tencent's own Hy4 model card says the model can read fine-grained image detail and interpret complex charts.",
+              "source_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/README.md",
+              "tier": "lab",
+              "date": "2026-12-18",
+              "quote": "Hy4 can understand fine-grained image details and interpret complex charts"
+            }
+          ],
+          "reconciliation": null,
+          "as_of": "2026-12-18"
+        },
+        "agents": {
+          "claims": [
+            {
+              "sentence": "Tencent's own Hy4 model card says the model supports computer-use workflows across both command-line and graphical interfaces.",
+              "source_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/README.md",
+              "tier": "lab",
+              "date": "2026-12-18",
+              "quote": "It supports computer-use workflows across command-line interfaces (CLI) and graphical user interfaces (GUI)"
+            }
+          ],
+          "reconciliation": null,
+          "as_of": "2026-12-18"
+        },
+        "frontend": {
+          "claims": [
+            {
+              "sentence": "Tencent's own Hy4 model card says it was optimized for frontend work so generated UI is both polished and functionally complete.",
+              "source_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/README.md",
+              "tier": "lab",
+              "date": "2026-12-18",
+              "quote": "so that generated interfaces are not only visually polished but also functionally complete"
+            }
+          ],
+          "reconciliation": null,
+          "as_of": "2026-12-18"
+        },
+        "coding": {
+          "claims": [
+            {
+              "sentence": "Tencent's own Hy4 model card says its default deep chain-of-thought reasoning mode is meant for complex tasks including coding.",
+              "source_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/README.md",
+              "tier": "lab",
+              "date": "2026-12-18",
+              "quote": "(deep chain-of-thought), which suits complex tasks such as math, coding, and reasoning"
+            }
+          ],
+          "reconciliation": null,
+          "as_of": "2026-12-18"
+        }
+      },
       "usage": {
         "openrouter": {
           "category": "overall",
