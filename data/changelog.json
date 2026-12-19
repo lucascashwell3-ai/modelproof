@@ -5992,5 +5992,26 @@
     "sources": [
       "https://openrouter.ai/google/gemini-helium"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "model": "Hy4",
+    "field": "price_input",
+    "old": 0.42,
+    "new": 0.42,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "model": "Muse Glimmer 1.5",
+    "field": "added",
+    "old": null,
+    "new": "new model",
+    "sources": [
+      "https://openrouter.ai/meta/muse-glimmer-1.5"
+    ]
   }
 ]
