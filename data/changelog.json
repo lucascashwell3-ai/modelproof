@@ -6013,5 +6013,16 @@
     "sources": [
       "https://openrouter.ai/meta/muse-glimmer-1.5"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "model": "Hy4",
+    "field": "price_input",
+    "old": 0.42,
+    "new": 0.42,
+    "sources": [
+      "openrouter",
+      "litellm"
+    ]
   }
 ]
